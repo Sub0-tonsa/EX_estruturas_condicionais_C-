@@ -1,0 +1,7 @@
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\bin\Debug\EX5 - IMC.exe.config
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\bin\Debug\EX5 - IMC.exe
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\bin\Debug\EX5 - IMC.pdb
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\obj\Debug\EX5 - IMC.csproj.AssemblyReference.cache
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\obj\Debug\EX5 - IMC.csproj.CoreCompileInputs.cache
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\obj\Debug\EX5 - IMC.exe
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX5 - IMC\obj\Debug\EX5 - IMC.pdb

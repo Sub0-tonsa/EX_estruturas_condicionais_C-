@@ -1,0 +1,7 @@
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\bin\Debug\EX2 - positivo_negativo.exe.config
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\bin\Debug\EX2 - positivo_negativo.exe
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\bin\Debug\EX2 - positivo_negativo.pdb
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\obj\Debug\EX2 - positivo_negativo.csproj.AssemblyReference.cache
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\obj\Debug\EX2 - positivo_negativo.csproj.CoreCompileInputs.cache
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\obj\Debug\EX2 - positivo_negativo.exe
+D:\home\giovanni_25325\Documents\EX_estruturas_condicionais_C-\EX1\EX2 - positivo_negativo\obj\Debug\EX2 - positivo_negativo.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\home\\giovanni_25325\\Documents\\EX_estruturas_condicionais_C-\\EX1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D3F0A66-22A0-4A8A-B2DA-C76543E4D522}|EX5 - IMC\\EX5 - IMC.csproj|d:\\home\\giovanni_25325\\documents\\ex_estruturas_condicionais_c-\\ex1\\ex5 - imc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D3F0A66-22A0-4A8A-B2DA-C76543E4D522}|EX5 - IMC\\EX5 - IMC.csproj|solutionrelative:ex5 - imc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\home\\giovanni_25325\\Documents\\EX_estruturas_condicionais_C-\\EX1\\EX5 - IMC\\Program.cs",
+              "RelativeDocumentMoniker": "EX5 - IMC\\Program.cs",
+              "ToolTip": "D:\\home\\giovanni_25325\\Documents\\EX_estruturas_condicionais_C-\\EX1\\EX5 - IMC\\Program.cs",
+              "RelativeToolTip": "EX5 - IMC\\Program.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwDYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:54:17.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
